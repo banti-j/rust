@@ -1,5 +1,2 @@
-# Ignore nested private repo
-hello_rust/
-
 # Rust build artifacts
 **/target/
